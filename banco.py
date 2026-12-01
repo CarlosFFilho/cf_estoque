@@ -13,8 +13,8 @@ from config import FUSO, PAGINA, TABELA, LOTE_INSERCAO, CLIMA_EN
 @st.cache_resource
 def conectar_supabase():
     
-    SUPABASE_URL = ["SUPABASE_URL"]
-    SUPABASE_KEY = ["SUPABASE_KEY"]
+    SUPABASE_URL = st.secrets["SUPABASE_URL"]
+    SUPABASE_KEY = st.secrets["SUPABASE_KEY"]
 
     return create_client(SUPABASE_URL, SUPABASE_KEY)
 
